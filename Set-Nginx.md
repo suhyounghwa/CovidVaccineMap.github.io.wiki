@@ -1,4 +1,5 @@
 ## 프록시 설정
+> /etc/nginx/conf.d/proxy.conf
 ```
 server {
   # 80번 포트로 nginx가 요청을 수신
