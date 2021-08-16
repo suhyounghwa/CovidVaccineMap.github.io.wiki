@@ -1,1 +1,2 @@
-Welcome to the CovidVaccineMap.github.io wiki!
+# Explanation
+* NginX
