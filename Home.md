@@ -1,5 +1,5 @@
 # Nginx
-* [선택 이유](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0)
+* [Reason for Select](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0)
 * [Install Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A4%EC%B9%98)
 * [Set Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A4%EC%A0%95)
 # WAS
