@@ -22,15 +22,7 @@
 vEthernet(In-NIC) -> 인터넷 프로토콜 버전4(TCP/IPv4)  
 > IP : 10.0.0.254  
 > Subnet Mask : 255.255.255.0  
-  
-vEthernet(Default Switch) -> 인터넷 프로토콜 버전 4(TCP/IPv4)  
-> IP : 172.18.32.1  
-> Subnet Mask : 255.255.240.0  
-  
-vEthernet(WSL) -> 인터넷 프로토콜 버전 4(TCP/IPv4)  
-> IP : 172.22.80.1  
-> Subnet Mask : 255.255.240.0  
-  
+   
 Wi-Fi 속성 공유  
 > 홈 네트워킹 연결 : vEthernet(In-NIC)
   
