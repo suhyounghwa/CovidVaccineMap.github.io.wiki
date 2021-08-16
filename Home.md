@@ -1,14 +1,14 @@
 # WEB Server  
-[Set Environment for WEB](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WEB)
-[NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)
+* [Set Environment for WEB](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WEB)
+* [NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)
 ### NginX
 * [Reason for Select](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Reason-for-Select)
 * [Install NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX)
 * [Set NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-NginX)
 
 # WAS Server  
-[Set Environment for WAS](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WAS)
-[NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)
+* [Set Environment for WAS](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WAS)
+* [NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)
 ### Python
 * [Install Python 3.8](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Python-3.8)
 * [Change to Python 3.8 Default Mode](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Change-to-Python-3.8-Default-Mode)
