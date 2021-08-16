@@ -1,4 +1,5 @@
-# Nginx
+# WEB
+### Nginx
 * [Reason for Select](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Reason-for-Select)
 * [Install Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Nginx)
 * [Set Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Nginx)
