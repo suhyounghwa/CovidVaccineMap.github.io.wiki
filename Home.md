@@ -1,6 +1,6 @@
 # Nginx
 * [선택 이유](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A0%ED%83%9D%EC%9D%B4%EC%9C%A0)
-* [설치](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A4%EC%B9%98)
+* [Install Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A4%EC%B9%98)
 * [설정](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%84%A4%EC%A0%95)
 # WAS
 * [Install Python 3.8](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Python-3.8-%EC%84%A4%EC%B9%98)
