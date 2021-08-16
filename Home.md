@@ -1,2 +1,5 @@
-# Explanation
-* NginX 선택 이유
+# Nginx
+* 선택 이유
+* 설치
+* 설정
+
