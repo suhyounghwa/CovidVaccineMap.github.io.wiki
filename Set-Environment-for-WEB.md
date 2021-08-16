@@ -1,4 +1,7 @@
-* Vms Name: module2-Web
+* Vms Name: module2-Web.vhdx
+* Vms Location: C:\HyperV\VMs\
+* Network Setting: In-NIC
+* Image File: ubuntu-20.04.2-live-server-amd64.iso
 * OS: Ubuntu 20.04
 * API: Nginx
 * CPU: 2
