@@ -5,7 +5,7 @@
 `sudo apt install -y nginx`  
 nginx 설치  
 ![3](https://user-images.githubusercontent.com/87630630/129536665-14b55b7f-7ad8-4e8d-b468-fd119b9c9279.png)  
-`sudo service nginx start` 
+`sudo service nginx start`   
 nginx 시작   
 `sudo service nginx status`, `systemctl status nginx service`  
 nginx 상태 확인  
