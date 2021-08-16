@@ -5,6 +5,6 @@
 # WAS
 * [Python 3.8 설치](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Python-3.8-%EC%84%A4%EC%B9%98)
 * [Python 3.8 기본 모드로 변경](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Python-3.8-%EA%B8%B0%EB%B3%B8-%EB%AA%A8%EB%93%9C%EB%A1%9C-%EB%B3%80%EA%B2%BD)
-# SPECIFICATION
+# Specification
 * [스팩 정의](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/%EC%8A%A4%ED%8C%A9-%EC%A0%95%EC%9D%98)
 
