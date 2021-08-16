@@ -1,2 +1,2 @@
-sudo apt undate  
-sudo apt install - y nginx
+`sudo apt update`  
+`sudo apt install -y nginx`
