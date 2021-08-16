@@ -1,9 +1,9 @@
 # WEB Server  
 [Set Environment for WEB](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WEB)
-### Nginx
+### NginX
 * [Reason for Select](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Reason-for-Select)
-* [Install Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Nginx)
-* [Set Nginx](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Nginx)
+* [Install NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX)
+* [Set NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-NginX)
 
 # WAS Server  
 [Set Environment for WAS](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WAS)
