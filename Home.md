@@ -19,5 +19,6 @@
 #### WEB Server - 이효경
 * [WEB Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server)
 #### WAS Server - 서영화
+* [WAS Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WAS-Server)
 #### Management supervision - 차윤선
-
+* [Management supervision](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Management-supervision)
