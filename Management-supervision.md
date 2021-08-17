@@ -38,9 +38,9 @@ option :
 -s : 네트워크 통계  
 
 자주 사용 하는 옵션  
-netstat -nap : 연결을 기다리는 목록과 프로그램을 보여준다
+netstat -nap : 연결을 기다리는 목록과 프로그램을 보여줌  
 netstat -an | grep 포트번호 : 특정 포트가 사용 중에 있는지 확인 
-netstat -nlpt : TCP listening 상태의 포트와 프로그램을 보여준다
+netstat -nlpt : TCP listening 상태의 포트와 프로그램을 보여줌  
 
 netstat 상태 값
 
