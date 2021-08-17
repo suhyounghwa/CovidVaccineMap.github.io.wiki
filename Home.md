@@ -17,6 +17,7 @@
 #### Network Communication - 김재환
 * [Network Communication](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Network-Communication)
 #### WEB Server - 이효경
+* [To do](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/To-do)
 #### WAS Server - 서영화
 #### Management supervision - 차윤선
 
