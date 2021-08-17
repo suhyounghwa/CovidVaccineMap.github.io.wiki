@@ -2,6 +2,6 @@
 
 * [[NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)] wiki 문서를 참고하여 네트워크 설정
 
-* [[Install NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX)] wiki 문서를 참고하여 Nginx 설치
+* [[Install NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX)] wiki 문서를 참고하여 NginX 설치
 
-* [[Set NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-NginX)] wiki 문서를 참고하여 reverse proxy 설정
+* [[Set NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-NginX)] wiki 문서를 참고하여 Reverse Proxy 설정
