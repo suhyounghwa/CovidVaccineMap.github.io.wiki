@@ -23,11 +23,11 @@ HTML 텍스트 파일을 비롯하여 이미지나 음성 데이터 같은 정�
 
 ⦁ Network 연결 상태 확인
 
-netstat - 네트워크 접속, 라우팅 테이블, 네트워크 인터페이스의 통계 정보를 보여주는 도구
-사용 방법 :
+netstat - 네트워크 접속, 라우팅 테이블, 네트워크 인터페이스의 통계 정보를 보여주는 도구  
+사용 방법 :  
 netstat [옵션] [| grep 포트 번호 or 서비스 명]
 
-option : 
+option :  
 -l (listen) : 연결 가능한 상태
 -n (number port) : 포트 넘버
 -t (tcp) : tcp
@@ -38,7 +38,7 @@ option :
 -r : 라우팅 테이블
 -s : 네트워크 통계
 
-자주 사용 하는 옵션
+자주 사용 하는 옵션  
 netstat -nap : 연결을 기다리는 목록과 프로그램을 보여준다
 netstat -an | grep 포트번호 : 특정 포트가 사용 중에 있는지 확인 
 netstat -nlpt : TCP listening 상태의 포트와 프로그램을 보여준다
