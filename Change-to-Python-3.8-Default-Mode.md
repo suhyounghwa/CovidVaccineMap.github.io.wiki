@@ -1,6 +1,7 @@
 ### Method 1 : update-alternatives
 `update-alternatives --config python`  
-`update-alternatives --install /usr/bin/python python /usr/local/bin/python3.8 1`  
+`update-alternatives --install /usr/bin/python python /usr/bin/python3.8 1`  
+`update-alternatives --remove python /usr/bin/python2.7`
   
 If you didn't find the installation route, use this code.  
 `whereis python3`
