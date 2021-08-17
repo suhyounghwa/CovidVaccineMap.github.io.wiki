@@ -14,7 +14,8 @@
 * [Install Python 3.8](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Python-3.8)
 * [Change to Python 3.8 Default Mode](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Change-to-Python-3.8-Default-Mode)
 # Development Part
-#### Network Communication - 김재환  
+#### Network Communication - 김재환
+* [Network Communication](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Network-Communication)
 #### WEB Server - 이효경
 #### WAS Server - 서영화
 #### Management supervision - 차윤선
