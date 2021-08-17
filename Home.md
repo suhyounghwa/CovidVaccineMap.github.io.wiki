@@ -20,5 +20,6 @@
 * [WEB Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server)
 #### WAS Server - 서영화
 * [Install Hyper-V](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V)
+* [Install Ubuntu20.04 Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Ubuntu20.04-Server)
 #### Management supervision - 차윤선
 * [Management supervision](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Management-supervision)
