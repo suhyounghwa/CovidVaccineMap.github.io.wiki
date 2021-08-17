@@ -10,6 +10,6 @@
 * 가상환경 활성화  
 `source venv/bin/activate`
 * Flask 설치
-> `pip install Flask`
+`pip install Flask`
 * 파이썬 파일 작성  
 `vi app.py`
