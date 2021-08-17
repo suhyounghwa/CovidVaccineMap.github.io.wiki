@@ -1,7 +1,7 @@
-* [Set Environment for WEB] wiki 문서를 참고하여 VMs 구축
+* [[Set Environment for WEB](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-Environment-for-WEB)] wiki 문서를 참고하여 VMs 구축
 
-* [NIC] wiki 문서를 참고하여 네트워크 설정
+* [[NIC](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/NIC)] wiki 문서를 참고하여 네트워크 설정
 
-* [Install NginX] wiki 문서를 참고하여 Nginx 설치
+* [[Install NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX)] wiki 문서를 참고하여 Nginx 설치
 
-* [Set NginX] wiki 문서를 참고하여 reverse proxy 설정
+* [[Set NginX](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Set-NginX)] wiki 문서를 참고하여 reverse proxy 설정
