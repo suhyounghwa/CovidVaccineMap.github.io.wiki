@@ -22,7 +22,7 @@
 * [Install Hyper-V](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V)
 * [Install Ubuntu20.04 Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Ubuntu20.04-Server)
 * [Make VMs](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Make-VMs)
-* [And Then](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/And-Then)
+* [Flask](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Flask)
 #### Management supervision - 차윤선
 * [Management supervision](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Management-supervision)
 * [WAS Flask](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WAS-Flask)
