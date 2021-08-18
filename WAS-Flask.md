@@ -1,4 +1,4 @@
-#파이썬 가상환경(venv : Virtual Environments) 구성  
+## 파이썬 가상환경(venv : Virtual Environments) 구성  
 
 파이썬, PIP 설치 후 파이썬의 가상환경인 venv의 구성을 위한 디렉토리 생성  
 여기서는 /flask_dir 라는 경로 생성  
@@ -32,13 +32,13 @@ activate파일은 스크립트 -> 실행퍼미션(x)이 부여되어 있지 않�
 가상환경 명칭이 ( )에 포함되어 명령프롬프트의 맨 앞에 표시 : (www_3.0)  
 www_3.0 이라는 가상환경으로 진입했다는 것 확인  
 
-#파이썬 프레임워크 Flask 설치  
+## 파이썬 프레임워크 Flask 설치  
 Flask라는 파이썬 웹 프레임워크 설치  
 `pip install Flask`, `pip3 install Flask`  
 ![image](https://user-images.githubusercontent.com/87630630/129864519-2fe28c01-463c-447c-af82-b5aeaf132da7.png)  
 정상적으로 설치되었다면 “파이썬 + 파이썬 가상환경 + 웹서버” 설치까지 완료된 것  
 
-#파이썬 웹페이지 작성 및 실행  
+## 파이썬 웹페이지 작성 및 실행  
 웹프레임워크(Flask)까지 설치 완료 후 홈페이지 소스를 작성할 디렉토리 생성  
 여기선 /www_3.0 이라는 디렉토리 생성  
 `cd flask_dir`  
@@ -83,7 +83,7 @@ Flask 명령에 애플리케이션 명을 주지 않으면 환경변수 FLASK_AP
 Flask 명령으로 웹서버를 구동하는 라인 포함해도 좋음  
 ![image](https://user-images.githubusercontent.com/87630630/129865080-16be4ea0-91de-4152-bf71-44ad24972859.png)  
 ![image](https://user-images.githubusercontent.com/87630630/129865118-f187dbd9-fcf3-443d-9488-aa3753c4fece.png)  
-#또다른 실행방법  
+## 또다른 실행방법  
 Flask 명령어로 app 웹애플리케이션을 실행하면 내부적으로 python명령을 이용해 실행하게 되지만 직접 python 명령으로 app.py를 실행할 수도 있음  
 -> app.py 소스에 app.run()함수를 추가로 작성해줌  
 `if __name__ == ‘__main__’:  
