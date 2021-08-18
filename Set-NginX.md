@@ -16,6 +16,7 @@ server {
   }
 }
 ```
+* nginx 리로딩  
+`sudo service nginx reload` 
 * 적용되었는지 확인  
-`sudo service nginx reload`  
-`curl http://10.0.0.26:5000`
+ `curl http://10.0.0.26:5000`
