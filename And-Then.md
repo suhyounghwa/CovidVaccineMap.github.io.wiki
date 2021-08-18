@@ -12,4 +12,6 @@
 * Flask 설치  
 `pip install Flask`
 * 파이썬 파일 작성  
-`vi app.py`
+`vi app.py`  
+* 가상환경 비활성화  
+`deactivate`
