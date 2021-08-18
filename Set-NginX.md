@@ -20,7 +20,7 @@ server {
 `sudo service nginx reload` 
 * 적용되었는지 확인  
  `curl http://10.0.0.26:5000`
-> curl 후, Permission Denied 등 이상한 오류가 뜨면 안 된다.만약 오류가 뜬다면 vi /etc/nginx/nginx.conf 의 user nginx 부분을 root로 바꾼다.
+> curl 후, Permission Denied 등 이상한 오류가 뜨면 안 된다. 만약 오류가 뜬다면 vi /etc/nginx/nginx.conf 의 user nginx 부분을 root로 바꾼다.
 * sites-enabled에 추가  
 `ln -s /etc/nginx/sites-available/reverse-proxy.conf /etc/nginx/sites-enabled/reverse-proxy.conf`
 * 적용 검사  
