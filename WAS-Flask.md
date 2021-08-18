@@ -56,6 +56,7 @@ app = Flask(__name__)
 @app.route(‘/’)  
 def hello_index():  
 	return ‘Hello, World!’```  
+
 ![image](https://user-images.githubusercontent.com/87630630/129864640-0edcee2f-5e13-41f9-a0f8-602a0ec9cce2.png)  
 위 파일(app.py)은 Flask 웹프레임워크로 작성하는 메인 앱이 될 것  
 이 Flask 애플리케이션 이름을 환경변수로 지정, 디버깅 모드를 위한 환경변수도 지정해줌  
@@ -88,6 +89,7 @@ Flask 명령어로 app 웹애플리케이션을 실행하면 내부적으로 pyt
 -> app.py 소스에 app.run()함수를 추가로 작성해줌  
 ```if __name__ == ‘__main__’:  
 	App.run(host:’0.0.0.0’, port=3000)```  
+
 ![image](https://user-images.githubusercontent.com/87630630/129865202-a8816c64-9706-42a4-8aae-627acfcdffe3.png)  
 app.run() 함수에 host와 post를 위와 같이 인자로 전달해주어야 함  
 이후 python3 명령으로 app 웹애플리케이션 실행  
