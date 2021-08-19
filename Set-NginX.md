@@ -30,3 +30,5 @@ server {
 ![4](https://user-images.githubusercontent.com/74041144/130018671-0fb0afdf-12f8-4416-8c73-5ed8cdee480a.png)
 * index.html 수정  
 `sudo vi /usr/share/nginx/html/index.html`
+* nginx 리로딩  
+`sudo service nginx reload`
