@@ -1,4 +1,4 @@
-##Python 가상 환경 만들기  
+## Python 가상 환경 만들기  
 모듈 python3-venv을 설치할 패키지를 설치하여 시작  
 `sudo apt install python3-venv`  
 Flask 프로젝트의 상위 디렉터리 생성  
@@ -11,7 +11,7 @@ Python의 로컬 복사본이 프로젝트 디렉터리 내에서 pip 호출 myp
 가상 환경에 응용프로그램을 설치하기 전에 활성화  
 `source myprojectenv/bin/activate`  
 
-##Flask 애플리케이션 설정  
+## Flask 애플리케이션 설정  
 이제 가상환경에 있으므로 Flask 및 uWSGI 설치 후 애플리케이션 설계 가능  
 휠 아카이브가 없는 경우에도 패키지가 설치되도록 하려면 wheel의 로컬 인스턴스와 함께 설치 pip함  
 `pip install wheel`  
@@ -19,7 +19,7 @@ Python의 로컬 복사본이 프로젝트 디렉터리 내에서 pip 호출 myp
 이제 Flask와 uWSGI 설치  
 `pip install uwsgi flask`  
 
-###샘플 앱 만들기  
+### 샘플 앱 만들기  
 이제 flask 사용이 가능하므로 샘플 애플리케이션을 만들어 볼 것  
 `vi myprojsect/myproject.py`  
 ```
@@ -57,3 +57,4 @@ from myproject import app
   
 if __name__ == "__main__:  
     app.run()  
+## uWSGI 구성
