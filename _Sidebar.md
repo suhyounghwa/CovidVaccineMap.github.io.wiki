@@ -21,3 +21,20 @@
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Change-to-Python-3.8-Default-Mode>Change to Python 3.8 Default Mode</a></li>
       </ul>
   </ul>
+<h1>Development Part</h1>
+  <p>Network Communication - 김재환<p>
+    <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Network-Communication>Network Communication</a></li></ul>
+  <p>WEB Server - 이효경<p>
+    <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server>WEB Server</a></li></ul>
+  <p>WAS Server - 서영화<p>
+    <ul>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V>Install Hyper V</a></li>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Ubuntu20.04-Server>Install Ubuntu20.04 Server</a></li>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Make-VMs>Make VMs</a></li>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Flask>Flask</a></li>
+    </ul>
+  <p>Management supervision - 차윤선<p>
+    <ul>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Management-supervision>Management supervision</a></li>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WAS-Flask>WAS Flask</a></li>
+    </ul>
