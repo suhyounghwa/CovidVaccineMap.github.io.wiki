@@ -34,4 +34,6 @@ server {
 `sudo vi /usr/share/nginx/html/index.html`  
 ![index](https://user-images.githubusercontent.com/43572462/130027346-928676aa-4d81-44d3-b477-1393875681d7.png)
 * nginx 리로딩  
-`sudo service nginx reload`
+`sudo service nginx reload`  
+* 접속 확인  
+![image](https://user-images.githubusercontent.com/43572462/130033146-738338a3-d116-41c3-97c5-705fd1a3d0d2.png)
