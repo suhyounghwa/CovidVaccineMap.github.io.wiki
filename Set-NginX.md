@@ -27,6 +27,8 @@ server {
 `nginx -t`
 * index.html 경로 수정  
 `sudo vi /etc/nginx/sites-enabled/default`  
+만약 sites-enabled에 default 파일이 없다면 sites-available 안에 있는 defalut 파일로 수정 후 아래 명령 수행
+`sudo mv /etc/nginx/sites-available/defalut /etc/nginx/sites-enabled`
 ![4](https://user-images.githubusercontent.com/74041144/130018671-0fb0afdf-12f8-4416-8c73-5ed8cdee480a.png)
 * index.html 수정  
 `sudo vi /usr/share/nginx/html/index.html`
