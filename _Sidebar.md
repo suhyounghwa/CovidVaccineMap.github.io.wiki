@@ -28,7 +28,7 @@
     <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server>WEB Server</a></li></ul>
   <p>WAS Server - 서영화<p>
     <ul>
-        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V>Install Hyper V</a></li>
+        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V>Install Hyper-V</a></li>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Ubuntu20.04-Server>Install Ubuntu20.04 Server</a></li>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Make-VMs>Make VMs</a></li>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Flask>Flask</a></li>
