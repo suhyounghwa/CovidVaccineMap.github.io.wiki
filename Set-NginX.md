@@ -25,3 +25,8 @@ server {
 `ln -s /etc/nginx/sites-available/reverse-proxy.conf /etc/nginx/sites-enabled/reverse-proxy.conf`
 * 적용 검사  
 `nginx -t`
+* index.html 경로 수정  
+`sudo vi /etc/nginx/sites-enabled/default`  
+![4](https://user-images.githubusercontent.com/74041144/130018671-0fb0afdf-12f8-4416-8c73-5ed8cdee480a.png)
+* index.html 수정  
+`sudo vi /usr/share/nginx/html/index.html`
