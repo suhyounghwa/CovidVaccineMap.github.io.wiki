@@ -26,3 +26,4 @@
 #### Management supervision - 차윤선
 * [Management supervision](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Management-supervision)
 * [WAS Flask](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WAS-Flask)
+* [uWSGI](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/uWSGI)
