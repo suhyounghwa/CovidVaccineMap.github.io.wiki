@@ -18,7 +18,6 @@
     <li>Python</li>
       <ul>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Python-3.8>Install Python 3.8</a></li>
-        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-NginX>Install NginX</a></li>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Change-to-Python-3.8-Default-Mode>Change to Python 3.8 Default Mode</a></li>
       </ul>
   </ul>
