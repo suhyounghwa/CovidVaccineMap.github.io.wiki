@@ -56,5 +56,6 @@ Output
 from myproject import app  
   
 if __name__ == "__main__:  
-    app.run()  
+    app.run()
+```  
 ## uWSGI 구성
