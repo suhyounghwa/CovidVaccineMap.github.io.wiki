@@ -22,11 +22,11 @@ server {
 }
 ```
 * ngix 설정 변경  
-/etc/nginx/sites-enabled 안에 있는 파일이 아닌 위에 생성한 /etc/nginx/conf.d/reverse-proxy.conf 로 동작할 수 있도록 수정
-> sudo vi /etc/nginx/nginx.conf  
+/etc/nginx/sites-enabled 안에 있는 파일이 아닌 위에 생성한 /etc/nginx/conf.d/reverse-proxy.conf 로 동작할 수 있도록 수정  
+`sudo vi /etc/nginx/nginx.conf`    
 ![image](https://user-images.githubusercontent.com/43572462/130181288-1756281a-3778-43bd-aa40-eb8cb7e04b27.png)
 * index.html 수정  
-> sudo vi /usr/share/nginx/html/index.html  
+`sudo vi /usr/share/nginx/html/index.html`  
 ![image](https://user-images.githubusercontent.com/43572462/130181781-b79f55f4-68b3-4d17-90bc-9ea4fa4481ae.png)
 * nginx 리로딩  
 `sudo service nginx reload`  
