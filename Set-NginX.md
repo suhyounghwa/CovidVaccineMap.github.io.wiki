@@ -1,5 +1,3 @@
-* default virtual host 설정  
-`unlink /etc/nginx/sites-enabled/default`
 * reverse-proxy를 위한 conf 파일 생성  
 `sudo vi /etc/nginx/conf.d/reverse-proxy.conf`
 > reverse-proxy.conf
@@ -9,33 +7,32 @@ server {
   listen 80;
   listen [::]:80;
 
+  # index.html 경로 수정  
+  root html;
+  index index.html index.htm;
+
   # / 경로로 요청이 들어왔을 때 (하위 경로로 들어왔을 때도 포함)
   location /test {
     # proxy_pass (실제 http 서버가 열려있는 url); 으로 프록시 설정이 끝난다.
     proxy_pass http://10.0.0.26:5000; 
   }
-location /hello {
+  location /hello {
     proxy_pass http://10.0.0.26:5000; 
   }
 }
 ```
-* nginx 리로딩  
-`sudo service nginx reload` 
-* 적용되었는지 확인  
- `curl http://10.0.0.26:5000`
-> curl 후, Permission Denied 등 이상한 오류가 뜨면 안 된다. 만약 오류가 뜬다면 vi /etc/nginx/nginx.conf 의 user nginx 부분을 root로 바꾼다.
-* 적용 검사  
-`nginx -t`
-* index.html 경로 수정  
-`sudo vi /etc/nginx/sites-enabled/default`  
-> 만약 sites-enabled에 default 파일이 없다면 sites-available 안에 있는 defalut 파일로 수정 후 아래 명령 수행  
-> `sudo mv /etc/nginx/sites-available/defalut /etc/nginx/sites-enabled`  
-
-![4](https://user-images.githubusercontent.com/74041144/130018671-0fb0afdf-12f8-4416-8c73-5ed8cdee480a.png)
+* ngix 설정 변경  
+/etc/nginx/sites-enabled 안에 있는 파일이 아닌 위에 생성한 /etc/nginx/conf.d/reverse-proxy.conf 로 동작할 수 있도록 수정
+> sudo vi /etc/nginx/nginx.conf  
+![image](https://user-images.githubusercontent.com/43572462/130181288-1756281a-3778-43bd-aa40-eb8cb7e04b27.png)
 * index.html 수정  
-`sudo vi /usr/share/nginx/html/index.html`  
-![index](https://user-images.githubusercontent.com/43572462/130027346-928676aa-4d81-44d3-b477-1393875681d7.png)
+> sudo vi /usr/share/nginx/html/index.html  
+![image](https://user-images.githubusercontent.com/43572462/130181781-b79f55f4-68b3-4d17-90bc-9ea4fa4481ae.png)
 * nginx 리로딩  
 `sudo service nginx reload`  
 * 접속 확인  
-![image](https://user-images.githubusercontent.com/43572462/130033146-738338a3-d116-41c3-97c5-705fd1a3d0d2.png)
+![image](https://user-images.githubusercontent.com/43572462/130181436-3e792080-3b11-4a61-9497-d63475d0b34c.png)
+* 10.0.0.16/hello  
+![image](https://user-images.githubusercontent.com/43572462/130181547-36731744-f93d-47c9-a9b6-1de8bf869850.png)
+* 10.0.0.16/test  
+![image](https://user-images.githubusercontent.com/43572462/130181621-553ef6c8-1fd1-4d8e-9f3d-cbe85993faac.png)
