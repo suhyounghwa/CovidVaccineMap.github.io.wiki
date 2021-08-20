@@ -9,7 +9,5 @@ Forward Proxy : Proxy Server에서 In/Out bound 패킷에 대한 보안 정책(C
 Reverse Proxy : Proxy Server를 인터넷, 인트라 넷 리소스 앞에 위치. Proxy는 일반적으로, 여러 서버 간 부하,분산, 서로 다른 웹 사이트의 컨텐츠 표시,HTTP이외 프로토콜을 통해 WAS에 요청 전달한다. 외부 사용자는 실제 내부망에 있는 서버의 존재를 모른다. 모든 접속은 Revers Proxy서버로 들어오며, Reverse Proxy는 요청에 맵핑되는 내부 서버의 정보를 알고 요청을 넘겨준다. 따라서 내부 서버의 정보를 외부로 부터 숨길 수 있다.
 
 Reverse Proxy를 사용하여 Web서버와 Proxy서버를 연결
--
--
--
+
 
