@@ -25,8 +25,10 @@
   <p>Network Communication - 김재환<p>
     <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Network-Communication>Network Communication</a></li></ul>
   <p>WEB Server - 이효경<p>
-    <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server>WEB Server</a></li></ul>
-    <ul><li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Git-Setting>Git Setting</a></li></ul>
+    <ul>
+       <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server>WEB Server</a></li>
+       <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Git-Setting>Git Setting</a></li>
+   </ul>
   <p>WAS Server - 서영화<p>
     <ul>
         <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V>Install Hyper-V</a></li>
