@@ -1,7 +1,7 @@
 * default virtual host 설정  
 `unlink /etc/nginx/sites-enabled/default`
 * reverse-proxy를 위한 conf 파일 생성  
-`sudo vi /etc/nginx/sites-available/reverse-proxy.conf`
+`sudo vi /etc/nginx/conf.d/reverse-proxy.conf`
 > reverse-proxy.conf
 ```
 server {
@@ -24,8 +24,6 @@ location /hello {
 * 적용되었는지 확인  
  `curl http://10.0.0.26:5000`
 > curl 후, Permission Denied 등 이상한 오류가 뜨면 안 된다. 만약 오류가 뜬다면 vi /etc/nginx/nginx.conf 의 user nginx 부분을 root로 바꾼다.
-* sites-enabled에 추가  
-`ln -s /etc/nginx/sites-available/reverse-proxy.conf /etc/nginx/sites-enabled/reverse-proxy.conf`
 * 적용 검사  
 `nginx -t`
 * index.html 경로 수정  
