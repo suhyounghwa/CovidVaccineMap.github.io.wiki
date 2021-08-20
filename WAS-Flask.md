@@ -54,9 +54,12 @@ Flask라는 파이썬 웹 프레임워크 설치
 from flask import Flask  
 app = Flask(__name__)  
 
-@app.route(‘/’)  
+@app.route(‘/hello’)  
 def hello_index():  
 	return ‘Hello, World!’
+@app.route('/test')
+def test():
+        return 'test'
 ```  
 
 ![image](https://user-images.githubusercontent.com/87630630/129864640-0edcee2f-5e13-41f9-a0f8-602a0ec9cce2.png)  
