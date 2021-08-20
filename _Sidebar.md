@@ -27,7 +27,7 @@
   <p>WEB Server - 이효경<p>
     <ul>
        <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server>WEB Server</a></li>
-       <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Git-Setting>Git Setting</a></li>
+       <li><a href=https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Git-Code-Download>Git Code Download</a></li>
    </ul>
   <p>WAS Server - 서영화<p>
     <ul>
