@@ -10,8 +10,11 @@ server {
   listen [::]:80;
 
   # / 경로로 요청이 들어왔을 때 (하위 경로로 들어왔을 때도 포함)
-  location / {
+  location /test {
     # proxy_pass (실제 http 서버가 열려있는 url); 으로 프록시 설정이 끝난다.
+    proxy_pass http://10.0.0.26:5000; 
+  }
+location /hello {
     proxy_pass http://10.0.0.26:5000; 
   }
 }
