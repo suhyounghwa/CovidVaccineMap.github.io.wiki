@@ -18,7 +18,7 @@
 * [Network Communication](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Network-Communication)
 #### WEB Server - 이효경
 * [WEB Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/WEB-Server)
-* [Code Download](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Code-Download)
+* [Git Code Download](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Git-Code-Download)
 #### WAS Server - 서영화
 * [Install Hyper-V](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Hyper-V)
 * [Install Ubuntu20.04 Server](https://github.com/suhyounghwa/CovidVaccineMap.github.io/wiki/Install-Ubuntu20.04-Server)
